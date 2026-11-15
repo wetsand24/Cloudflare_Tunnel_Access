@@ -13,6 +13,7 @@ My other videos: [Jellyfin setup](https://youtu.be/hurqeeMF53U) (to watch from o
   Keeping DNS at the registrar (partial/CNAME setup) only works on Cloudflare's Business and Enterprise plans.
 - A free Cloudflare account (Zero Trust Free plan for Access)
 - A Linux machine with Docker and Docker Compose (I used Debian 13 with Docker 29)
+- 2 CPU cores, 1 GB RAM and 8 GB disk for cloudflared and one app
 
 ## No Docker yet? Install it (Debian 12/13)
 From Docker's official guide: https://docs.docker.com/engine/install/debian/
